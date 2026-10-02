@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "services": "Hizmetler",
+    "projects": "Projeler",
+    "software": "Yazılım",
+    "about": "Hakkımızda",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "SEBA Mühendislik",
+    "subtitle": "İnşaat ve Danışmanlık",
+    "description": "Profesyonel mühendislik, inşaat ve danışmanlık hizmetleri. Proje yönetiminden yapısal tasarıma kadar, her projede mükemmellik sunuyoruz.",
+    "callUs": "İletişime Geçin",
+    "happyClients": "100% Mutlu Müşteriler",
+    "onTimeDelivery": "Zamanında Teslimat",
+    "qualityAssured": "Kalite Garantili"
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "projectManagement": "Proje Yönetimi",
+    "designDrawing": "2D & 3D Tasarım Çizimi",
+    "healthSafety": "İş Sağlığı ve Güvenliği",
+    "siteServices": "Saha Hizmetleri",
+    "manufacturing": "Üretim Kapasitesi",
+    "structuralSteel": "Yapısal Çelik İşleri",
+    "pressureVessels": "Basınçlı Kaplar",
+    "chimneysFlues": "Bacalar ve Baca Sistemleri",
+    "heavyFabrication": "Ağır Çelik İmalatı"
+  },
+  "about": {
+    "title": "SEBA Mühendislik Hakkında",
+    "description": "SEBA Mühendislik İnşaat ve Danışmanlık, profesyonel mühendislik, inşaat ve danışmanlık hizmetleri konusunda önde gelen bir sağlayıcıdır. İnşaat Mühendisi Selahattin BABADAĞ liderliğinde, proje yönetimi, yapısal tasarım, saha hizmetleri ve ağır çelik imalatı konularında uzmanlaşmış bulunmaktayız. Ekibimiz, geniş deneyimi en son teknoloji ile birleştirerek müşterilerimize olağanüstü sonuçlar sunmaktadır. Endüstriyel, ticari ve altyapı projeleri dahil olmak üzere çeşitli sektörlerde çalışıyoruz ve her girişimde en yüksek kalite, güvenlik ve verimlilik standartlarını garanti ediyoruz."
+  },
+  "gallery": {
+    "title": "Proje Galerisi",
+    "description": "Mühendislik, inşaat ve danışmanlık hizmetlerimizdeki uzmanlığımızı sergileyen tamamlanmış projelerimizin portföyünü keşfedin."
+  },
+  "contact": {
+    "title": "İletişime geçelim!",
+    "name": "Ad",
+    "email": "E-posta",
+    "message": "Mesaj",
+    "send": "Gönder",
+    "sending": "Gönderiliyor...",
+    "successMessage": "Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.",
+    "errorMessage": "Mesaj gönderilirken bir hata oluştu. Lütfen tekrar deneyin veya doğrudan sbabadag@gmail.com adresine e-posta gönderin.",
+    "phone": "Telefon",
+    "address": "Adres",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "copyright": "Telif Hakkı © 2024 SEBA Mühendislik İnşaat ve Danışmanlık. Tüm hakları saklıdır.",
+    "owner": "Sahibi: İnş. Müh. Selahattin BABADAĞ"
+  },
+  "projects": {
+    "title": "Projelerimiz",
+    "subtitle": "Başarılı inşaat projelerimizin ve referanslarımızın portföyünü sergiliyoruz",
+    "sectionTitle": "Proje Referansları",
+    "photos": "fotoğraf",
+    "viewGallery": "Galeriyi Görüntüle",
+    "stats": {
+      "completed": "Tamamlanan Projeler",
+      "experience": "Yıl Deneyim",
+      "satisfaction": "Müşteri Memnuniyeti",
+      "team": "Takım Üyesi"
+    }
+  },
+  "software": {
+    "eyebrow": "SEBA Yazılım",
+    "title": "Mühendislik Yazılımlarımız",
+    "description": "Kendi projelerimizde geliştirdiğimiz ve günlük iş akışımızda kullandığımız mühendislik araçlarını ücretsiz paylaşıyoruz.",
+    "name": "Kompozit Kiriş Tasarımı",
+    "version": "Sürüm 1.0",
+    "lead": "Nervürlü (trapez sac) döşemeye oturan kompozit çelik-beton kirişlerin TS EN 1994-1-1 (Eurocode 4) ve Türkiye Ulusal Eki'ne göre tasarımını yapan masaüstü uygulaması. Kesit tesirlerini kendisi hesaplar, tüm IPE/HEA kesitlerini deneyerek ağırlıkça en hafif çözümü bulur ve renkli Word raporu üretir.",
+    "f1": "Zati yükler otomatik hesaplanır (çelik + beton + trapez sac); siz yalnızca ekstra zati ve hareketli yükü girersiniz",
+    "f2": "37 IPE/HEA kesiti denenir, tüm kontrolleri sağlayan en hafif kesit seçilir",
+    "f3": "Nervür aralığı optimizasyonu: m² döşeme başına en az çelik tüketen çözüm",
+    "f4": "Kalıp sacı kontrolü: eğilme, mesnet ezilmesi ve sehim",
+    "f5": "Stud çapını siz girersiniz; boyunu ve sayısını program hesaplar",
+    "f6": "Renkli, tablolu Word (RTF) rapor ve el hesaplarıyla çapraz doğrulanmış hesap çekirdeği",
+    "howTitle": "Kurulum (3 adım)",
+    "how1": "Paketi indirin (68 MB)",
+    "how2": "Zip dosyasını bir klasöre açın",
+    "how3": "KURULUM.cmd dosyasına çift tıklayın",
+    "downloadLabel": "Ücretsiz indir",
+    "sizeValue": "68 MB",
+    "reqValue": "Windows 10 / 11 (64-bit) — .NET kurulumu gerekmez",
+    "download": "İndir",
+    "releases": "Tüm sürümler ve sürüm notları",
+    "manual": "Kurulum paketinin içinde 579 satırlık kullanım kılavuzu bulunur.",
+    "verified": "92 otomatik test ile doğrulanmış hesap çekirdeği.",
+    "note": "Mühendislik hesap aracıdır; nihai tasarımın sorumluluğu kullanıcı mühendise aittir."
+  },
+  "admin": {
+    "login": {
+      "title": "Yönetici Girişi",
+      "subtitle": "SEBA Mühendislik Kontrol Paneli",
+      "password": "Şifre",
+      "enterPassword": "Yönetici şifresini girin",
+      "login": "Giriş Yap",
+      "defaultPassword": "Varsayılan şifre: admin123"
+    },
+    "dashboard": {
+      "title": "Yönetici Kontrol Paneli",
+      "subtitle": "Projelerinizi ve referanslarınızı yönetin",
+      "logout": "Çıkış Yap",
+      "addProject": "Yeni Proje Ekle",
+      "editProject": "Projeyi Düzenle",
+      "existingProjects": "Mevcut Projeler",
+      "noProjects": "Henüz proje yok. İlk projenizi ekleyin!",
+      "projectTitle": "Proje Başlığı",
+      "location": "Konum",
+      "year": "Yıl",
+      "category": "Kategori",
+      "description": "Açıklama",
+      "photos": "Proje Fotoğrafları * (Birden fazla seçebilirsiniz)",
+      "photosSelected": "fotoğraf seçildi",
+      "addProject": "Proje Ekle",
+      "updateProject": "Projeyi Güncelle",
+      "cancel": "İptal",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "successAdd": "Proje başarıyla eklendi!",
+      "successUpdate": "Proje başarıyla güncellendi!",
+      "successDelete": "Proje başarıyla silindi!",
+      "deleteConfirm": "Bu projeyi silmek istediğinizden emin misiniz?"
+    }
+  },
+  "galleryModal": {
+    "close": "Kapat",
+    "of": "/"
+  },
+  "common": {
+    "admin": "Yönetici",
+    "incorrectPassword": "Yanlış şifre. Lütfen tekrar deneyin."
+  },
+  "news": {
+    "title": "Haberler",
+    "subtitle": "Son haberler ve güncellemeler",
+    "loading": "Yükleniyor...",
+    "addNews": "Yeni Haber Ekle",
+    "editNews": "Haberi Düzenle",
+    "newsTitle": "Haber Başlığı",
+    "newsContent": "Haber İçeriği",
+    "newsImage": "Haber Fotoğrafı",
+    "newsDate": "Tarih",
+    "existingNews": "Mevcut Haberler",
+    "noNews": "Henüz haber yok. İlk haberinizi ekleyin!",
+    "addNewsButton": "Haber Ekle",
+    "updateNewsButton": "Haberi Güncelle",
+    "successAdd": "Haber başarıyla eklendi!",
+    "successUpdate": "Haber başarıyla güncellendi!",
+    "successDelete": "Haber başarıyla silindi!",
+    "deleteConfirm": "Bu haberi silmek istediğinizden emin misiniz?"
+  }
+}
+

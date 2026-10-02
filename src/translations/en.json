@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "software": "Software",
+    "about": "About us",
+    "contact": "Contact us"
+  },
+  "hero": {
+    "title": "SEBA Engineering",
+    "subtitle": "Construction & Consultancy",
+    "description": "Professional engineering, construction, and consultancy services. From project management to structural design, we deliver excellence in every project.",
+    "callUs": "Contact Us",
+    "happyClients": "100% Happy Clients",
+    "onTimeDelivery": "On-Time Delivery",
+    "qualityAssured": "Quality Assured"
+  },
+  "services": {
+    "title": "Our Services",
+    "projectManagement": "Project Management",
+    "designDrawing": "2D & 3D Design Drawing",
+    "healthSafety": "Health & Safety",
+    "siteServices": "Site Services",
+    "manufacturing": "Manufacturing Capacity",
+    "structuralSteel": "Structural Steel Work",
+    "pressureVessels": "Pressure Vessels",
+    "chimneysFlues": "Chimneys & Flues",
+    "heavyFabrication": "Heavy Steel Fabrication"
+  },
+  "about": {
+    "title": "About SEBA Engineering",
+    "description": "SEBA Engineering Construction & Consultancy is a leading provider of professional engineering, construction, and consultancy services. Under the leadership of Civil Engineer Selahattin BABADAĞ, we specialize in project management, structural design, site services, and heavy steel fabrication. Our team combines extensive experience with cutting-edge technology to deliver exceptional results for our clients. We work across various sectors including industrial, commercial, and infrastructure projects, ensuring the highest standards of quality, safety, and efficiency in every undertaking."
+  },
+  "gallery": {
+    "title": "Project Gallery",
+    "description": "Explore our portfolio of completed projects showcasing our expertise in engineering, construction, and consultancy services."
+  },
+  "contact": {
+    "title": "Let's get in touch!",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "successMessage": "Your message has been sent successfully! We will get back to you soon.",
+    "errorMessage": "An error occurred while sending the message. Please try again or send an email directly to sbabadag@gmail.com.",
+    "phone": "Phone",
+    "address": "Address",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "copyright": "Copyright © 2024 SEBA Engineering Construction & Consultancy. All rights reserved.",
+    "owner": "Owner: Civil Eng. Selahattin BABADAĞ"
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Showcasing our portfolio of successful construction projects and references",
+    "sectionTitle": "Project References",
+    "photos": "photos",
+    "viewGallery": "View Gallery",
+    "stats": {
+      "completed": "Completed Projects",
+      "experience": "Years Experience",
+      "satisfaction": "Client Satisfaction",
+      "team": "Team Members"
+    }
+  },
+  "software": {
+    "eyebrow": "SEBA Software",
+    "title": "Our Engineering Software",
+    "description": "We share the in-house engineering tools we develop and use in our daily workflow, free of charge.",
+    "name": "Composite Beam Design",
+    "version": "Version 1.0",
+    "lead": "A desktop application that designs composite steel-concrete beams on ribbed (trapezoidal decking) floors to TS EN 1994-1-1 (Eurocode 4) with the Turkish National Annex. It computes the design forces itself, tries every IPE/HEA section to find the lightest solution and produces a colour Word report.",
+    "f1": "Dead loads are computed automatically (steel + concrete + decking); you only enter the extra dead and live loads",
+    "f2": "37 IPE/HEA sections are checked and the lightest passing section is selected",
+    "f3": "Rib spacing optimisation: the solution using the least steel per m² of floor",
+    "f4": "Decking check: bending, web crushing and deflection",
+    "f5": "You enter the stud diameter; the length and the number are calculated automatically",
+    "f6": "Colour, tabular Word (RTF) report and a calculation engine cross-checked against hand calculations",
+    "howTitle": "Installation (3 steps)",
+    "how1": "Download the package (68 MB)",
+    "how2": "Extract the zip into a folder",
+    "how3": "Double-click KURULUM.cmd",
+    "downloadLabel": "Free download",
+    "sizeValue": "68 MB",
+    "reqValue": "Windows 10 / 11 (64-bit) — no .NET installation required",
+    "download": "Download",
+    "releases": "All versions and release notes",
+    "manual": "The package includes a 579-line user manual.",
+    "verified": "Calculation engine verified by 92 automated tests.",
+    "note": "An engineering calculation tool; final design responsibility remains with the user engineer."
+  },
+  "admin": {
+    "login": {
+      "title": "Admin Login",
+      "subtitle": "SEBA Engineering Control Panel",
+      "password": "Password",
+      "enterPassword": "Enter admin password",
+      "login": "Login",
+      "defaultPassword": "Default password: admin123"
+    },
+    "dashboard": {
+      "title": "Admin Control Panel",
+      "subtitle": "Manage your projects and references",
+      "logout": "Logout",
+      "addProject": "Add New Project",
+      "editProject": "Edit Project",
+      "existingProjects": "Existing Projects",
+      "noProjects": "No projects yet. Add your first project!",
+      "projectTitle": "Project Title",
+      "location": "Location",
+      "year": "Year",
+      "category": "Category",
+      "description": "Description",
+      "photos": "Project Photos * (You can select multiple)",
+      "photosSelected": "photo(s) selected",
+      "addProject": "Add Project",
+      "updateProject": "Update Project",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete",
+      "successAdd": "Project added successfully!",
+      "successUpdate": "Project updated successfully!",
+      "successDelete": "Project deleted successfully!",
+      "deleteConfirm": "Are you sure you want to delete this project?"
+    }
+  },
+  "galleryModal": {
+    "close": "Close",
+    "of": "of"
+  },
+  "common": {
+    "admin": "Admin",
+    "incorrectPassword": "Incorrect password. Please try again."
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Latest news and updates",
+    "loading": "Loading...",
+    "addNews": "Add New News",
+    "editNews": "Edit News",
+    "newsTitle": "News Title",
+    "newsContent": "News Content",
+    "newsImage": "News Photo",
+    "newsDate": "Date",
+    "existingNews": "Existing News",
+    "noNews": "No news yet. Add your first news!",
+    "addNewsButton": "Add News",
+    "updateNewsButton": "Update News",
+    "successAdd": "News added successfully!",
+    "successUpdate": "News updated successfully!",
+    "successDelete": "News deleted successfully!",
+    "deleteConfirm": "Are you sure you want to delete this news?"
+  }
+}
+
